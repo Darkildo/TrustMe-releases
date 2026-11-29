@@ -3,6 +3,44 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 13.5.3 (2026-11-29)
+
+Обновление безопасности: блокировка, скрытые чаты, звонки и удаление аккаунта стали надёжнее.
+
+**Что изменилось в 13.5.3**
+- Скрытые чаты открываются только через раздел «Безопасность». Поиск больше не подсказывает, верный ли введённый код, а скрытый чат нельзя открыть в обход раздела — из контактов, с карты или из итога звонка.
+- На экране входящего звонка при заблокированном приложении не показывается имя собеседника из скрытого чата.
+- Пока приложение заблокировано, запросы разрешений и уведомления о правах ждут разблокировки и не появляются поверх экрана PIN.
+- Биометрия привязана к текущему набору лиц и отпечатков: если на устройстве добавили новое лицо или палец, вход по биометрии отключается и нужно ввести PIN.
+- Android: после устаревшего уведомления о звонке приложение больше не остаётся поверх экрана блокировки.
+- Заблокированные контакты и контакты без права «Звонки» больше не могут вам дозвониться. Посторонний не может подключиться к групповому звонку, подставив другую группу.
+- Если вы и собеседник позвонили друг другу одновременно, камера не включится, когда вы звонили голосом.
+- Смена PIN больше не перешифровывает базу сообщений: раньше, если приложение закрывалось в этот момент, переписку можно было потерять.
+- Удаление аккаунта спрашивает PIN и действительно стирает с устройства ключи, базу и данные приложения; локальное стирание (тревожный код, лимит попыток) удаляет полный список данных.
+- После удаления аккаунта и новой регистрации без перезапуска сообщения больше не уходят контактам прежнего аккаунта.
+- Копии выбранных фото и файлов удаляются из кеша после отправки.
+- Точка на карте в чате показывает заглушку и загружает карту только по нажатию: поставщик карт не узнаёт ваш IP и район без вашего действия.
+
+---
+
+Security update: app lock, hidden chats, calls and account deletion are more robust.
+
+**What's changed in 13.5.3**
+- Hidden chats open only from the Security section. Search no longer reveals whether a typed code is correct, and a hidden chat can no longer be opened by going around the section — from contacts, the map or a call summary.
+- The incoming call screen of a locked app no longer shows the name of a hidden-chat contact.
+- While the app is locked, permission requests and rights notifications wait for unlock instead of appearing over the PIN screen.
+- Biometrics are bound to the current set of faces and fingerprints: if a new face or finger is added on the device, biometric login is turned off and the PIN is required.
+- Android: after a stale call notification the app no longer stays on top of the lock screen.
+- Blocked contacts and contacts without the "Calls" permission can no longer call you. An outsider can no longer join a group call by naming a different group.
+- If you and your contact call each other at the same moment, the camera won't turn on when you placed a voice call.
+- Changing the PIN no longer re-encrypts the message database: previously, if the app was closed at that moment, conversations could be lost.
+- Account deletion asks for the PIN and really erases keys, the database and app data from the device; local wipe (panic code, attempt limit) removes the full list of data.
+- After deleting an account and registering again without restarting, messages no longer go to contacts of the previous account.
+- Copies of picked photos and files are removed from the cache after sending.
+- A location in a chat shows a placeholder and loads the map only when tapped: the map provider no longer learns your IP and area without your action.
+
+
+
 ## 13.5.2 (2026-10-27)
 
 Видео-стикеры в панели появляются быстрее и больше не теряют прозрачность.
