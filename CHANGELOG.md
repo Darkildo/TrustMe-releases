@@ -3,6 +3,38 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 13.5.4 (2026-12-02)
+
+Обновление безопасности: ядро приложения строже проверяет данные от собеседника, доставка устойчивее к сбоям, а в библиотеках шифрования соединения и базы сообщений исправлены уязвимости.
+
+**Что изменилось в 13.5.4**
+- Точка на карте и превью ссылки снова доходят до собеседника: раньше получатель видел только текст сообщения.
+- Отметки «прочитано» и «просмотрено» от собеседника действуют только на ваши отправленные сообщения. Собеседник больше не может пометить прочитанным сообщение, которое пришло вам, сбить таймер исчезающих сообщений или «сжечь» одноразовое медиа.
+- Неверные часы на устройстве собеседника больше не сбивают состав группы, роли и таймер исчезающих сообщений.
+- Заблокированный контакт не получает ваш профиль и аватар, не может добавить вас в группу и не дозвонится.
+- Удаление сообщения стирает связанные данные только в его чате и не задевает другие чаты.
+- Сообщение, которое приложение не смогло обработать с первого раза, приходит повторно, а не теряется. Остановка соединения, пока приложение ещё подключается к серверу, срабатывает сразу.
+- Видео-стикер с испорченным кадром больше не может занять много памяти.
+- Исправлены уязвимости в библиотеках шифрования соединения и базы сообщений. Ваши данные остаются на месте: база открывается тем же ключом, ничего переносить не нужно.
+- Приложение собрано на Flutter 3.50.1 и Dart 3.14.0 (было 3.47.8), последняя стабильная версия.
+
+---
+
+Security update: the app core checks data from your contact more strictly, delivery copes better with failures, and vulnerabilities in the connection and message database encryption libraries are fixed.
+
+**What's changed in 13.5.4**
+- Locations and link previews reach your contact again: previously the recipient saw only the message text.
+- "Read" and "viewed" receipts from a contact now apply only to messages you sent. A contact can no longer mark a message sent to you as read, throw off the disappearing-messages timer or "burn" view-once media.
+- A wrong clock on your contact's device no longer throws off group membership, roles or the disappearing-messages timer.
+- A blocked contact doesn't get your profile or avatar, can't add you to a group and can't call you.
+- Deleting a message erases its related data only in its own chat and leaves other chats untouched.
+- A message the app couldn't process the first time arrives again instead of being lost. Stopping the connection while the app is still connecting to the server now takes effect right away.
+- A video sticker with a corrupted frame can no longer take up a lot of memory.
+- Vulnerabilities in the connection and message database encryption libraries are fixed. Your data stays in place: the database opens with the same key, nothing needs to be migrated.
+- The app is built with Flutter 3.50.1 and Dart 3.14.0 (previously 3.47.8), the latest stable release.
+
+
+
 ## 13.5.3 (2026-11-29)
 
 Обновление безопасности: блокировка, скрытые чаты, звонки и удаление аккаунта стали надёжнее.

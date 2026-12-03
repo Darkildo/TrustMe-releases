@@ -68,7 +68,8 @@ The links always point to the latest version. Older versions and change notes ar
 
 ## Recent changes
 
-- **13.5.3**, November 2026: a security update: hidden chats open only from the Security section, blocked contacts and contacts without the Calls permission can no longer call you, changing the PIN no longer puts conversations at risk, deleting the account really erases data from the device, a location in a chat loads the map only when tapped.
+- **13.5.4**, December 2026: a security update: locations and link previews reach your contact again, read receipts from a contact apply only to messages you sent, a wrong clock on your contact's device no longer throws off groups or the disappearing-messages timer, a blocked contact doesn't get your profile, vulnerabilities in the encryption libraries are fixed; built with Flutter 3.50.1.
+- **13.5.3**: a security update: hidden chats open only from the Security section, blocked contacts and contacts without the Calls permission can no longer call you, changing the PIN no longer puts conversations at risk, deleting the account really erases data from the device, a location in a chat loads the map only when tapped.
 - **13.5.2**: video stickers in the panel appear faster and no longer lose their transparency; the database encryption and cryptographic libraries are updated, your data and conversations stay the same.
 - **13.5.1**: animated stickers no longer freeze or disappear, incoming stickers download on their own on any network; screen transitions use your theme colors, without a white flash.
 - **13.5**: built with Flutter 3.47.8 and Dart 3.13.7, about 150 libraries updated, three error-handling bugs fixed.
