@@ -3,6 +3,51 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 14.0.0 (2026-12-06)
+
+Большое обновление: новый протокол связи и новое защищённое хранилище. Сообщения, группы и звонки стали надёжнее защищены от подделки, а удаление теперь стирает данные сразу.
+
+**Важно перед обновлением**
+- Аккаунт на устройстве создаётся заново. Старые переписки, контакты и резервные копии из прежних версий не переносятся: у новой версии другой протокол и другой формат защищённого хранилища, прочитать старые данные она не может. При первом запуске приложение предложит «Начать заново» и удалит с устройства все локальные данные прежней версии, включая резервные копии в приложении. Если они вам нужны, не обновляйтесь.
+- Обновиться должны все собеседники. Со старыми версиями связи не будет: их сообщения не дойдут. Приложение один раз предупредит, что сообщение пришло от старой версии, а при сканировании QR-кода, созданного старой версией, покажет сообщение с просьбой к собеседнику обновить приложение.
+
+**Что изменилось в 14.0.0**
+- Новый постоянный идентификатор пользователя. Контакт опознаётся не только по ключу, но и по идентификатору, который не меняется. Если идентификатор контакта не совпал с тем, что известно приложению, в чате и в профиле контакта появляется предупреждение о возможной подмене ключа с предложением встретиться и заново отсканировать QR-код.
+- Группы защищены сильнее. Состав и роли группы подписаны, сообщения и медиа в группе подписывает их автор. Подделать участника, роль или чужое сообщение стало заметно сложнее.
+- Защита от поддельных приглашений и знакомств: приглашения и рукопожатия скрыты от сервера, QR-код обязательно подписан, ответ на приглашение тоже подписан, а знакомство участников возможно только в общей группе.
+- Удаление стирает сразу. Удалённое сообщение, чат или группа исчезают вместе с медиа и ключами, а не живут в хранилище до очистки. Копии файлов в кэше приложения удаляются вместе с ними, а оставшиеся без сообщения файлы убирает автоматическая уборка кэша.
+- Новые резервные копии. Копии теперь делаются в новом формате, а при восстановлении приложение точнее сообщает о неверном пароле или повреждённом файле. Копии из версий до 14.0 восстановить нельзя: создайте новую.
+- Защищённые чаты: в настройках можно выбрать, показывать ли у собеседника в уведомлении текст ваших сообщений (если выключить, он увидит только «Новое сообщение»). Выключение защиты можно применить только к новым чатам или и к уже работающим.
+- Данные приложения (ключи, база сообщений, медиа, журнал) не попадают в облачные и системные резервные копии iOS и Android и не переносятся при смене телефона средствами системы. Перенос аккаунта выполняется внутри приложения.
+- Если перенос аккаунта на другое устройство оборвался, приложение объясняет, что произошло, и предлагает начать заново.
+- У неотправленного сообщения в подробностях указана причина: например, оно слишком долго ждало отправки, либо у контакта нет подтверждённого идентификатора.
+- Журнал приложения хранится в зашифрованном виде и не дольше 7 дней.
+- Автозагрузка медиа ограничена 500 МБ в сутки: после лимита файлы подгружаются только по нажатию, до следующих суток.
+- Для работы нужен сервер (нода) с поддержкой нового протокола: приложение сообщит, если сервер устарел.
+
+---
+
+A major update: a new communication protocol and a new protected storage. Messages, groups and calls are better protected against forgery, and deleting now erases data immediately.
+
+**Important before updating**
+- Your account on the device is created from scratch. Old chats, contacts and backups from earlier versions are not carried over: the new version uses a different protocol and a different protected storage format, and it cannot read the old data. On first launch the app offers "Start over" and deletes all local data of the earlier version from the device, including backups stored in the app. If you still need that data, do not update.
+- All of your contacts must update. There is no connection with old versions: their messages will not arrive. The app warns you once that a message came from an old version, and when you scan a QR code created by an old version it shows a message asking your contact to update the app.
+
+**What's changed in 14.0.0**
+- A new permanent user identifier. A contact is recognized not only by a key but also by an identifier that never changes. If a contact's identifier does not match what the app knows, a warning about a possible key substitution appears in the chat and in the contact's profile, suggesting you meet and scan the QR code again.
+- Groups are better protected. Group membership and roles are signed, and group messages and media are signed by their author. Forging a participant, a role or someone else's message is now much harder to get away with.
+- Protection against forged invitations and introductions: invitations and handshakes are now hidden from the server, the QR code must be signed, the reply to an invitation is signed too, and participants can be introduced only within a shared group.
+- Deleting erases immediately. A deleted message, chat or group disappears together with its media and keys instead of lingering in storage until a cleanup. Cached file copies are removed with it, and files left without a message are removed by the automatic cache cleanup.
+- New backups. Backups now use a new format, and when restoring the app reports a wrong password or a damaged file more precisely. Backups made by versions before 14.0 cannot be restored: create a new one.
+- Protected chats: in settings you can choose whether your contact sees the text of your messages in their notification (if turned off, they see only "New message"). Turning protection off can apply to new chats only, or to existing ones too.
+- App data (keys, message database, media, log) is excluded from iOS and Android cloud and system backups and is not carried over by the system when you switch phones. Account transfer is done inside the app.
+- If an account transfer to another device was interrupted, the app explains what happened and offers to start over.
+- A message that was not sent now shows the reason in its details: for example, it waited too long to be sent, or the contact has no confirmed identifier.
+- The app log is stored encrypted and for no more than 7 days.
+- Media auto-download is limited to 500 MB per day: after the limit, files download only when you tap them, until the next day.
+- A server (node) that supports the new protocol is required: the app will tell you if the server is out of date.
+
+
 ## 13.5.4 (2026-12-02)
 
 Обновление безопасности: ядро приложения строже проверяет данные от собеседника, доставка устойчивее к сбоям, а в библиотеках шифрования соединения и базы сообщений исправлены уязвимости.
