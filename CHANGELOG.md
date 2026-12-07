@@ -3,6 +3,45 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 14.1.0 (2026-12-07)
+
+Обновление защиты: ключ аккаунта теперь привязан к устройству, аватары и данные фоновых уведомлений больше не лежат на диске открытыми, а видеостикеры разбираются в изолированной песочнице.
+
+**Важно перед обновлением**
+- После обновления вернуться на 14.0 нельзя: ключ аккаунта переводится в новый формат, и прежняя версия его не откроет.
+- Обновление проходит само при первом входе по PIN-коду, заново создавать аккаунт не нужно. С собеседниками на 14.0 связь сохраняется.
+
+**Что изменилось в 14.1.0**
+- Ключ аккаунта привязан к устройству. Для входа теперь нужны и PIN-код, и ключ, который хранится в защищённом модуле устройства (StrongBox или TEE на Android, Secure Enclave на iOS, TPM на Windows). Копия папки с данными приложения без самого устройства не поддаётся подбору PIN-кода. На Linux и на компьютерах с Windows без TPM ключ хранится программно в системном хранилище, об этом сказано в настройках.
+- Код восстановления (по желанию): «Безопасность → Защита ключа». Код показывается один раз, его нужно записать. Он позволяет снова войти в аккаунт, если ключ устройства потерян, например после сброса системного хранилища ключей. Пока код не создан, в настройках висит напоминание.
+- Если ключ устройства недоступен, приложение говорит об этом прямо и предлагает вход по коду восстановления, а не сообщает о неверном PIN-коде. Неверные попытки ввода PIN-кода в этом случае не накапливаются.
+- В «Безопасность → Защита ключа» видно, как защищён ключ: аппаратно или программно.
+- Аватары контактов, групп и ваш собственный хранятся только в зашифрованном виде. Прежние открытые копии удаляются при первом запуске.
+- Данные фоновых уведомлений шифруются отдельным ключом, который регулярно меняется. Перенастройка проходит сама.
+- Видеостикеры разбираются в изолированной песочнице, поэтому повреждённый или специально подготовленный стикер не может навредить приложению. Видеостикер в группе от человека, которого нет в ваших контактах, показывается после нажатия.
+- Список чатов и счётчики непрочитанных открываются заметно быстрее на больших историях.
+- При удалении аккаунта ключ устройства стирается первым.
+
+---
+
+A security update: your account key is now bound to the device, avatars and background notification data are no longer stored unencrypted on disk, and video stickers are decoded in an isolated sandbox.
+
+**Important before updating**
+- After updating you cannot go back to 14.0: the account key is converted to a new format that the earlier version cannot open.
+- The upgrade happens automatically the first time you sign in with your PIN; you do not need to create the account again. Contacts on 14.0 can still reach you.
+
+**What's changed in 14.1.0**
+- The account key is bound to the device. Signing in now needs both your PIN and a key kept in the device's secure hardware (StrongBox or TEE on Android, Secure Enclave on iOS, TPM on Windows). A copy of the app's data folder cannot be used to guess the PIN without the device itself. On Linux and on Windows computers without a TPM, the key is stored in software in the system keystore, and settings say so.
+- Recovery code (optional): "Security → Key protection". The code is shown once, so write it down. It lets you sign in again if the device key is lost, for example after the system keystore is reset. Until you create one, settings show a reminder.
+- If the device key is unavailable, the app says so plainly and offers to sign in with the recovery code instead of reporting a wrong PIN. Wrong PIN attempts are not counted in this case.
+- "Security → Key protection" shows how the key is protected: in hardware or in software.
+- Avatars of contacts, groups and your own are stored only in encrypted form. Old unencrypted copies are removed on first launch.
+- Background notification data is encrypted with a separate key that is rotated regularly. This is set up automatically.
+- Video stickers are decoded in an isolated sandbox, so a damaged or crafted sticker cannot harm the app. A video sticker in a group from someone who is not in your contacts is shown after you tap it.
+- The chat list and unread counters open noticeably faster with long histories.
+- When you delete your account, the device key is erased first.
+
+
 ## 14.0.0 (2026-12-06)
 
 Большое обновление: новый протокол связи и новое защищённое хранилище. Сообщения, группы и звонки стали надёжнее защищены от подделки, а удаление теперь стирает данные сразу.
