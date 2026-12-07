@@ -3,6 +3,27 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 14.1.1 (2026-12-07)
+
+Исправление: в 14.1.0 на телефонах не создавался новый аккаунт.
+
+**Что изменилось в 14.1.1**
+- Новый аккаунт снова создаётся на Android и iOS. В 14.1.0 после генерации ключа экран долго показывал «Создание хранилища…», а затем сообщал, что генерацию завершить не удалось. Причина была в приложении, а не в сети или в устройстве.
+- Так же исправлены перенос аккаунта на новое устройство, смена PIN-кода и создание кода восстановления на аккаунтах, привязанных к устройству.
+- Если вы обновились с 14.0 на 14.1.0 и вошли, ключ аккаунта мог остаться в прежнем формате, без привязки к устройству. В 14.1.1 привязка выполнится сама при следующем входе по PIN-коду.
+- Если сохранить ключ аккаунта всё же не удалось, приложение сразу показывает понятную ошибку с кнопкой «Попробовать снова», а не ждёт полминуты.
+
+---
+
+A fix: in 14.1.0 a new account could not be created on phones.
+
+**What's changed in 14.1.1**
+- Creating a new account works again on Android and iOS. In 14.1.0, after the key was generated the screen showed "Creating storage…" for a long time and then said generation could not be completed. The cause was in the app, not in the network or the device.
+- Account transfer to a new device, changing the PIN and creating a recovery code on device-bound accounts are fixed as well.
+- If you updated from 14.0 to 14.1.0 and signed in, your account key may have stayed in the old format, not bound to the device. In 14.1.1 the binding happens automatically the next time you sign in with your PIN.
+- If the account key still cannot be stored, the app shows a clear error with a "Try again" button right away instead of waiting half a minute.
+
+
 ## 14.1.0 (2026-12-07)
 
 Обновление защиты: ключ аккаунта теперь привязан к устройству, аватары и данные фоновых уведомлений больше не лежат на диске открытыми, а видеостикеры разбираются в изолированной песочнице.
