@@ -26,7 +26,7 @@ TrustMe - мессенджер для тех, кто хочет общаться
 
 <p align="center">
   <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-arm64-v8a.apk"><img alt="Скачать для Android" src="https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-windows-x64.zip"><img alt="Скачать для Windows" src="https://img.shields.io/badge/Windows-ZIP-0078D4?style=for-the-badge"></a>&nbsp;
+  <a href="https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip"><img alt="Скачать для Windows" src="https://img.shields.io/badge/Windows-ZIP-0078D4?style=for-the-badge"></a>&nbsp;
   <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.deb"><img alt="Скачать для Linux" src="https://img.shields.io/badge/Linux-DEB-E95420?style=for-the-badge&logo=linux&logoColor=white"></a>
 </p>
 
@@ -40,14 +40,14 @@ TrustMe - мессенджер для тех, кто хочет общаться
 | **Android** (большинство телефонов) | [TrustMe-android-arm64-v8a.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-arm64-v8a.apk) | Android 10+ |
 | Android, старые 32-битные устройства | [TrustMe-android-armeabi-v7a.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-armeabi-v7a.apk) | Android 10+ |
 | Android, не знаете какой | [TrustMe-android-universal.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-universal.apk) | Android 10+, файл больше |
-| **Windows** | [TrustMe-windows-x64.zip](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-windows-x64.zip) | Windows 10 (19041+) или 11, x64 |
+| **Windows 14.1.1** | [TrustMe-windows-x64.zip](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip) | Windows 10 (19041+) или 11, x64 |
 | **Linux**: Ubuntu, Debian, Mint | [TrustMe-linux-x64.deb](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.deb) | Ubuntu 24.04+, Debian 13, Mint 22 |
 | Linux, портативная | [TrustMe-linux-x64.tar.gz](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.tar.gz) | glibc 2.38+, в т. ч. Fedora 40+ |
 | **iOS** | через TestFlight по приглашению | iOS 15.6+ |
 
 </details>
 
-Ссылки всегда ведут на последнюю версию. Снимки экрана сделаны с английским интерфейсом; русский язык включается в настройках. Прошлые версии и список изменений - в [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
+Для Android и Linux доступна версия 14.1.2, для Windows — 14.1.1. Снимки экрана сделаны с английским интерфейсом; русский язык включается в настройках. Прошлые версии и список изменений - в [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
 
 <table>
   <tr>
@@ -68,6 +68,7 @@ TrustMe - мессенджер для тех, кто хочет общаться
 
 ## Последние изменения
 
+- **14.1.2** для Android и Linux. При восстановлении из резервной копии приложение спрашивает, можно ли заменить данные. Исправлена доставка сообщений на другие устройства аккаунта. Добавлены подписи контрольных сумм.
 - **14.1.1**, декабрь 2026: исправлено создание нового аккаунта на телефонах (в 14.1.0 генерация ключа завершалась ошибкой), а также перенос аккаунта, смена PIN-кода и код восстановления на аккаунтах с привязкой к устройству.
 - **14.1.0**: ключ аккаунта привязан к устройству (StrongBox, TEE, Secure Enclave, TPM), переход сам при первом входе, вернуться на 14.0 нельзя; код восстановления по желанию в «Безопасность → Защита ключа»; аватары и данные фоновых уведомлений хранятся только зашифрованными; видеостикеры разбираются в изолированной песочнице, от незнакомых участников группы показываются по нажатию; список чатов открывается быстрее.
 - **14.0.0**: новый протокол и новое защищённое хранилище; аккаунт создаётся заново, старые данные и копии не переносятся, обновиться должны все собеседники; постоянный идентификатор пользователя и предупреждение о подмене ключа, подписанные группы, приглашения скрыты от сервера, удаление стирает сразу, новый формат резервных копий; нужна нода с новым протоколом.
@@ -292,7 +293,7 @@ sudo dnf install gtk3 mpv-libs libepoxy libsecret \
 
 ## Проверка подлинности файла
 
-К каждому релизу приложены файлы `SHA256SUMS-android.txt`, `SHA256SUMS-windows.txt` и `SHA256SUMS-linux.txt`.
+Скачайте файл `SHA256SUMS-android.txt` или `SHA256SUMS-linux.txt` из того же выпуска, что и пакет. В версии 14.1.2 к каждому списку прилагается подпись Ed25519 (`.sig`). Сверьте её с открытым ключом, полученным по независимому доверенному каналу. Для Windows используйте [`SHA256SUMS-windows.txt` (14.1.1)](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/SHA256SUMS-windows.txt).
 Сверьте сумму скачанного файла со строкой из списка:
 
 ```sh

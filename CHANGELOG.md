@@ -3,6 +3,37 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 14.1.2 (2026-12-21)
+
+**Android · Linux** — [Windows 14.1.1](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip)
+
+**Что изменилось в 14.1.2**
+
+- Перед заменой данных при восстановлении из резервной копии приложение запрашивает подтверждение.
+- Исправлена доставка сообщений на другие устройства того же аккаунта.
+- В групповых звонках усилена проверка состава участников.
+- Одноразовое медиа отмечается просмотренным перед показом. Если сохранить отметку не удалось, приложение не открывает файл.
+- К спискам контрольных сумм для Android и Linux добавлены цифровые подписи.
+
+---
+
+**What's changed in 14.1.2**
+
+- The app asks for confirmation before replacing your data when restoring a backup.
+- Fixed message delivery to other devices on the same account.
+- Group calls now check participant membership more strictly.
+- The app records a view before displaying view-once media. If it cannot save that record, the file stays closed.
+- The checksum lists for Android and Linux now include digital signatures.
+
+---
+
+Build: `14.1.2+350` · Source: `ffdde45b36cf47c8c05fbd9a7f4688a64d4bad41`
+
+Каждый файл SHA256SUMS подписан ключом Ed25519. Получите открытый ключ по доверенному каналу и проверьте подпись перед установкой.
+
+Each SHA256SUMS file has a detached Ed25519 signature. Obtain the public key through a trusted channel and verify the signature before installation.
+
+
 ## 14.1.1 (2026-12-07)
 
 Исправление: в 14.1.0 на телефонах не создавался новый аккаунт.
