@@ -3,6 +3,43 @@
 Те же заметки, что и в [Releases](https://github.com/Darkildo/TrustMe-releases/releases), собранные в один файл. Новые версии сверху. Каждая запись: сначала по-русски, затем по-английски.
 
 
+## 14.1.3 (2027-01-01)
+
+**Android · Windows · Linux**
+
+**Что изменилось в 14.1.3**
+
+- Если восстановление из резервной копии прервётся, прежние данные и файлы останутся на месте.
+- Режим «Заменить» убран: отправленные сообщения и группы в копию не входят, и он стирал их с устройства. Теперь об этом сказано на экранах резервной копии.
+- После восстановления заблокированные контакты остаются заблокированными, а сообщения групп не попадают в личные чаты. В старых копиях группа, где писал один человек, всё ещё может открыться как личный чат с ним.
+- Если сеть пропала сразу после отправки, сообщение ждёт в очереди и не уходит дважды.
+- Можно изменить и удалить любое своё сообщение, а не только одно из последних 200.
+- Если ответ на сообщение не отправился, его текст возвращается в поле ввода.
+- Заблокированный контакт больше не остаётся в списке тех, кто делится геопозицией.
+- Когда вы отклоняете групповой звонок при закрытом приложении, об этом узнают все участники, а не только звонивший.
+
+---
+
+**What's changed in 14.1.3**
+
+- If restoring a backup is interrupted, your existing data and files stay in place.
+- The "Replace" mode is gone. Backups don't include sent messages or groups, so it erased them from the device. The backup screens now say so.
+- After a restore, blocked contacts stay blocked and group messages no longer end up in private chats. In older backups, a group where only one person wrote may still open as a private chat with them.
+- If the network drops right after you send a message, it waits in the queue and isn't sent twice.
+- You can edit and delete any message you sent, not just one of the latest 200.
+- If a reply fails to send, its text returns to the input field.
+- Blocked contacts no longer stay in the list of people sharing their location.
+- When you decline a group call while the app is closed, every participant is notified, not just the caller.
+
+---
+
+Build: `14.1.3+351` · Source: `d53d9fc9acc5eca65985b7497f44f2d6b7c1f1ac`
+
+Каждый файл SHA256SUMS подписан ключом Ed25519. Получите открытый ключ по доверенному каналу и проверьте подпись перед установкой.
+
+Each SHA256SUMS file has a detached Ed25519 signature. Obtain the public key through a trusted channel and verify the signature before installation.
+
+
 ## 14.1.2 (2026-12-21)
 
 **Android · Windows · Linux**

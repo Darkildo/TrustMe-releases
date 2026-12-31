@@ -47,7 +47,7 @@ And if you would rather not depend even on our server, run your own: its source 
 
 </details>
 
-The current version for Android, Windows and Linux is 14.1.2. Older versions and change notes are in [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
+The current version for Android, Windows and Linux is 14.1.3. Older versions and change notes are in [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
 
 <table>
   <tr>
@@ -68,6 +68,7 @@ The current version for Android, Windows and Linux is 14.1.2. Older versions and
 
 ## Recent changes
 
+- **14.1.3**, January 2027: an interrupted backup restore no longer erases your data, and the "Replace" mode is gone; if the network drops right after you send a message, it waits in the queue and isn't sent twice; you can edit and delete any message you sent, not just one of the latest 200.
 - **14.1.2**. Restoring a backup now requires confirmation before replacing your data. This release fixes delivery to other devices on your account and adds signatures to the checksum files.
 - **14.1.1**, December 2026: creating a new account on phones works again (in 14.1.0 key generation ended with an error), as do account transfer, PIN change and the recovery code on device-bound accounts.
 - **14.1.0**: your account key is bound to the device (StrongBox, TEE, Secure Enclave, TPM), the upgrade happens on first sign-in and you cannot go back to 14.0; an optional recovery code in "Security → Key protection"; avatars and background notification data are stored only encrypted; video stickers are decoded in an isolated sandbox, and from unknown group members they are shown after a tap; the chat list opens faster.
@@ -229,7 +230,7 @@ Link previews are fetched by the sender's device.
 - **Transfer to a new device.** The new device shows a QR code and 4 digits, the old one sends an encrypted file and a 6-digit confirmation code,
   so someone who merely saw the QR cannot slip in a foreign account. Keys, contacts and groups move over; messages and media catch up from your other devices.
 - **Several devices.** A transfer does not disconnect the old device: both stay in the account, up to 8 in total. Remove a spare one in "My devices" and it signs out right away.
-- **Backup.** An encrypted archive protected by a password of at least 12 characters. Restoring from it creates a **new account**: exchange QR codes with your contacts again.
+- **Backup.** An encrypted archive protected by a password of at least 12 characters. It contains your contacts and what you received in private chats. Sent messages and groups are not included yet. Restoring from it creates a **new account**: exchange QR codes with your contacts again.
 - The backup stays inside the app until you export it. Without a transfer or a backup, losing your device means losing your keys and messages.
 
 ## Installation
@@ -293,7 +294,7 @@ iPhone builds are distributed via TestFlight by invitation. iOS 15.6 or later is
 
 ## Verifying downloads
 
-Download `SHA256SUMS-android.txt`, `SHA256SUMS-windows.txt` or `SHA256SUMS-linux.txt` from the same release as your package. Version 14.1.2 includes a detached Ed25519 signature (`.sig`) for each list. Verify it using a public key obtained through an independent trusted channel.
+Download `SHA256SUMS-android.txt`, `SHA256SUMS-windows.txt` or `SHA256SUMS-linux.txt` from the same release as your package. Since version 14.1.2, each release includes a detached Ed25519 signature (`.sig`) for each list. Verify it using a public key obtained through an independent trusted channel.
 Compare the checksum of your download with the matching line:
 
 ```sh
