@@ -26,7 +26,7 @@ And if you would rather not depend even on our server, run your own: its source 
 
 <p align="center">
   <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-arm64-v8a.apk"><img alt="Download for Android" src="https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip"><img alt="Download for Windows" src="https://img.shields.io/badge/Windows-ZIP-0078D4?style=for-the-badge"></a>&nbsp;
+  <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-windows-x64.zip"><img alt="Download for Windows" src="https://img.shields.io/badge/Windows-ZIP-0078D4?style=for-the-badge"></a>&nbsp;
   <a href="https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.deb"><img alt="Download for Linux" src="https://img.shields.io/badge/Linux-DEB-E95420?style=for-the-badge&logo=linux&logoColor=white"></a>
 </p>
 
@@ -40,14 +40,14 @@ And if you would rather not depend even on our server, run your own: its source 
 | **Android** (most phones) | [TrustMe-android-arm64-v8a.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-arm64-v8a.apk) | Android 10+ |
 | Android, older 32-bit devices | [TrustMe-android-armeabi-v7a.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-armeabi-v7a.apk) | Android 10+ |
 | Android, not sure which | [TrustMe-android-universal.apk](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-android-universal.apk) | Android 10+, larger file |
-| **Windows 14.1.1** | [TrustMe-windows-x64.zip](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip) | Windows 10 (19041+) or 11, x64 |
+| **Windows** | [TrustMe-windows-x64.zip](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-windows-x64.zip) | Windows 10 (19041+) or 11, x64 |
 | **Linux**: Ubuntu, Debian, Mint | [TrustMe-linux-x64.deb](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.deb) | Ubuntu 24.04+, Debian 13, Mint 22 |
 | Linux, portable | [TrustMe-linux-x64.tar.gz](https://github.com/Darkildo/TrustMe-releases/releases/latest/download/TrustMe-linux-x64.tar.gz) | glibc 2.38+, incl. Fedora 40+ |
 | **iOS** | TestFlight, by invitation | iOS 15.6+ |
 
 </details>
 
-Android and Linux downloads are at 14.1.2. Windows is at 14.1.1. Older versions and change notes are in [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
+The current version for Android, Windows and Linux is 14.1.2. Older versions and change notes are in [Releases](https://github.com/Darkildo/TrustMe-releases/releases).
 
 <table>
   <tr>
@@ -68,7 +68,7 @@ Android and Linux downloads are at 14.1.2. Windows is at 14.1.1. Older versions 
 
 ## Recent changes
 
-- **14.1.2** for Android and Linux. Restoring a backup now requires confirmation before replacing your data. This release fixes delivery to other devices on your account and adds signatures to the checksum files.
+- **14.1.2**. Restoring a backup now requires confirmation before replacing your data. This release fixes delivery to other devices on your account and adds signatures to the checksum files.
 - **14.1.1**, December 2026: creating a new account on phones works again (in 14.1.0 key generation ended with an error), as do account transfer, PIN change and the recovery code on device-bound accounts.
 - **14.1.0**: your account key is bound to the device (StrongBox, TEE, Secure Enclave, TPM), the upgrade happens on first sign-in and you cannot go back to 14.0; an optional recovery code in "Security → Key protection"; avatars and background notification data are stored only encrypted; video stickers are decoded in an isolated sandbox, and from unknown group members they are shown after a tap; the chat list opens faster.
 - **14.0.0**: a new protocol and a new protected storage; your account is created from scratch, old data and backups are not carried over, all your contacts must update; a permanent user identifier with a key substitution warning, signed groups, invitations hidden from the server, deleting erases immediately, a new backup format; a node with the new protocol is required.
@@ -293,7 +293,7 @@ iPhone builds are distributed via TestFlight by invitation. iOS 15.6 or later is
 
 ## Verifying downloads
 
-Download `SHA256SUMS-android.txt` or `SHA256SUMS-linux.txt` from the same release as your package. Version 14.1.2 includes a detached Ed25519 signature (`.sig`) for each list. Verify it using a public key obtained through an independent trusted channel. For Windows use [`SHA256SUMS-windows.txt` (14.1.1)](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/SHA256SUMS-windows.txt).
+Download `SHA256SUMS-android.txt`, `SHA256SUMS-windows.txt` or `SHA256SUMS-linux.txt` from the same release as your package. Version 14.1.2 includes a detached Ed25519 signature (`.sig`) for each list. Verify it using a public key obtained through an independent trusted channel.
 Compare the checksum of your download with the matching line:
 
 ```sh

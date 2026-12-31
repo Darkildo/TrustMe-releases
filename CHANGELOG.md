@@ -5,7 +5,7 @@
 
 ## 14.1.2 (2026-12-21)
 
-**Android · Linux** — [Windows 14.1.1](https://github.com/Darkildo/TrustMe-releases/releases/download/v14.1.1/TrustMe-windows-x64.zip)
+**Android · Windows · Linux**
 
 **Что изменилось в 14.1.2**
 
@@ -13,7 +13,8 @@
 - Исправлена доставка сообщений на другие устройства того же аккаунта.
 - В групповых звонках усилена проверка состава участников.
 - Одноразовое медиа отмечается просмотренным перед показом. Если сохранить отметку не удалось, приложение не открывает файл.
-- К спискам контрольных сумм для Android и Linux добавлены цифровые подписи.
+- Windows: обновлён встроенный видеоплеер, архив стал больше.
+- К спискам контрольных сумм для Android, Windows и Linux добавлены цифровые подписи.
 
 ---
 
@@ -23,11 +24,12 @@
 - Fixed message delivery to other devices on the same account.
 - Group calls now check participant membership more strictly.
 - The app records a view before displaying view-once media. If it cannot save that record, the file stays closed.
-- The checksum lists for Android and Linux now include digital signatures.
+- Windows: the built-in media player was updated, so the archive is larger.
+- The checksum lists for Android, Windows and Linux now include digital signatures.
 
 ---
 
-Build: `14.1.2+350` · Source: `ffdde45b36cf47c8c05fbd9a7f4688a64d4bad41`
+Build: `14.1.2+350` · Source: `ffdde45b36cf47c8c05fbd9a7f4688a64d4bad41` (Android, Linux) · `47ce06edd1d7a3e5941b0b00cd1a7fb447ee3ecb` (Windows)
 
 Каждый файл SHA256SUMS подписан ключом Ed25519. Получите открытый ключ по доверенному каналу и проверьте подпись перед установкой.
 
